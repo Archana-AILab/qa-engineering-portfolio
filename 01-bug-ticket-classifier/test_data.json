@@ -1,0 +1,6 @@
+{
+    "title": "Login Button Does not work",
+    "description": "Clicking the Login button has no affect. The button does not exhibit the login functionality",
+    "environment": "Test",
+    "severity": "High"
+}
