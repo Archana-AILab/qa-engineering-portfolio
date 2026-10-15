@@ -1,0 +1,18 @@
+{
+  "title": "Login not working",
+  "description": "User cannot login after clicking button",
+  "environment": "Chrome",
+  "severity": "medium"
+}
+
+{
+  "title": "Missing description",
+  "environment": "Firefox"
+}
+
+{
+  "title": "",
+  "description": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+  "environment": "Unknown",
+  "severity": "critical"
+}
