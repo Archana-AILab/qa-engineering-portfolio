@@ -1,0 +1,39 @@
+
+[
+  {
+    "description": "The user can login successfully, but payment fails immediately after entering the card details."
+  },
+  {
+    "description": "Admin access is working correctly, but regular users cannot access their accounts after resetting their password."
+  },
+  {
+    "description": "The login page displays a payment error even though no payment or card details are involved."
+  },
+  {
+    "description": "The administrator cannot access the payment dashboard because login fails after the password expires."
+  },
+  {
+    "description": "The cardholder can login, but the application reports an admin access security warning during checkout."
+  },
+  {
+    "description": "Everything works fine except that the payment page crashes occasionally, although login and password reset are unaffected."
+  },
+  {
+    "description": "The word login appears in the help text, but the actual problem is that the mobile page layout is broken."
+  },
+  {
+    "description": "Payment works, login works, and admin access works, but the user reports that the page is unusually slow."
+  },
+  {
+    "description": "An unauthorised user gained admin access after a successful payment and password reset."
+  },
+  {
+    "description": "The application says 'invalid password' when the user tries to pay by card, even though the password is correct."
+  },
+  {
+    "description": "The user cannot access the admin payment settings after login, but other admin pages work normally."
+  },
+  {
+    "description": "A cardholder reports that the word 'payment' is missing from a help article, with no payment functionality affected."
+  }
+]
