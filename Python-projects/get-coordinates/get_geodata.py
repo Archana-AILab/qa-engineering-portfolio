@@ -18,4 +18,4 @@ def get_geodata(city):
         else:
             return None
 
-print(get_geodata("NEW DELHI"))
+print(get_geodata("Mumbai"))
