@@ -1,0 +1,7 @@
+FROM python:3.12.4-slim
+COPY . /app 
+WORKDIR /app
+RUN pip install requests 
+CMD ["sh", "-c", "python get_geodata.py && sleep 4000"]
+
+# CMD ["sh", "-c", "sleep 3600"]
